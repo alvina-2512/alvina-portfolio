@@ -25,39 +25,73 @@
 
 <main>
 <section class="hero" id="home">
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-glow g1" aria-hidden="true"></div>
+  <div class="hero-glow g2" aria-hidden="true"></div>
+  <div class="hero-spotlight" id="heroSpotlight" aria-hidden="true"></div>
   <span class="orb o1" aria-hidden="true"></span>
   <span class="orb o2" aria-hidden="true"></span>
+  <span class="grid-spark s1" aria-hidden="true"></span>
+  <span class="grid-spark s2" aria-hidden="true"></span>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1><span class="l1">Hi, I'm Alvina</span><span class="l2">UI/UX Designer</span></h1>
-      <p class="lede">UI/UX designer focused on clear information architecture, inclusive patterns, and end-to-end case studies.</p>
+     
+      <h1>
+        <span class="l1 reveal-text">Hi, I'm <span class="name-accent">Alvina</span></span>
+        <span class="l2 reveal-text">UI/UX Designer</span>
+      </h1>
+      <p class="lede hero-lede">UI/UX designer focused on clear information architecture, inclusive patterns, and end-to-end case studies.</p>
       <div class="btns">
-        <a class="btn fill" href="#projects">View my portfolio</a>
-        <a class="btn ghost" href="#contact">Hire me</a>
+        <a class="btn fill magnetic" href="#projects"><span>View my portfolio</span><svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a class="btn ghost magnetic" href="#contact"><span>Hire me</span></a>
       </div>
+      <div class="hero-metrics" aria-label="Highlights">
+        <div class="metric"><b>4+</b><span>Certifications</span></div>
+        <div class="metric"><b>End-to-end</b><span>Designs</span></div>
+        <div class="metric"><b>Figma</b><span>to handoff</span></div>
+      </div>
+     
     </div>
     <div class="visual">
-      <span class="hero-badge b1" aria-hidden="true">Research-led</span>
-      <span class="hero-badge b2" aria-hidden="true">Design systems</span>
-      <div class="arch">
-        <img class="arch-img" src="a538e144-6918-4a36-936a-f6a08cce5ae9_removalai_preview.png" alt="Featured portfolio photograph">
+      <span class="hero-badge b1 floaty" aria-hidden="true"><span class="badge-dot"></span>Research-led</span>
+      <span class="hero-badge b2 floaty" aria-hidden="true"><span class="badge-dot"></span>Design systems</span>
+      <div class="portrait-wrap">
+        <div class="portrait-ring" aria-hidden="true"></div>
+        <div class="arch">
+          <img class="arch-img" src="a538e144-6918-4a36-936a-f6a08cce5ae9_removalai_preview.png" alt="Featured portfolio photograph">
+          <div class="arch-shine" aria-hidden="true"></div>
+        </div>
+        <div class="floating-card fc1" aria-hidden="true">
+          <span class="fc-icon">&#10022;</span>
+          <div><b>UX First</b><small>Human-centered</small></div>
+        </div>
       </div>
     </div>
   </div>
+  <a class="hero-scroll-indicator" href="#about" aria-label="Scroll to about section">
+    <span class="mouse"><span class="wheel"></span></span>
+  </a>
 </section>
 
   <div class="wrap strip-wrap">
-  <div class="strip">
-    <p>Tools I work with</p>
-    <ul>
-      <li><i class="t-html">H5</i>HTML</li>
-      <li><i class="t-css">C3</i>CSS</li>
-      <li><i class="t-js">JS</i>JavaScript</li>
-      <li><i class="t-figma">Fg</i>Figma</li>
-      <li><i class="t-github">GH</i>GitHub</li>
-    </ul>
+    <div class="strip marquee-shell">
+      <p>Tools I work with</p>
+      <div class="marquee" aria-label="Tools I work with">
+        <ul class="marquee-track">
+          <li><i class="t-html">H5</i>HTML</li>
+          <li><i class="t-css">C3</i>CSS</li>
+          <li><i class="t-js">JS</i>JavaScript</li>
+          <li><i class="t-figma">Fg</i>Figma</li>
+          <li><i class="t-github">GH</i>GitHub</li>
+          <li aria-hidden="true"><i class="t-html">H5</i>HTML</li>
+          <li aria-hidden="true"><i class="t-css">C3</i>CSS</li>
+          <li aria-hidden="true"><i class="t-js">JS</i>JavaScript</li>
+          <li aria-hidden="true"><i class="t-figma">Fg</i>Figma</li>
+          <li aria-hidden="true"><i class="t-github">GH</i>GitHub</li>
+        </ul>
+      </div>
+    </div>
   </div>
-</div>
 
 <section id="about">
   <div class="wrap">
@@ -88,19 +122,22 @@
       <h2>What I can do for your product.</h2>
     </div>
     <div class="svc">
-      <article class="svc-card">
+      <article class="svc-card glow-card">
+        <div class="card-glow" aria-hidden="true"></div>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
         <h3>UX research</h3>
         <p>Understand users' needs, pain points and journeys before a single screen is drawn.</p>
         <ul><li>User interviews</li><li>Journey mapping</li><li>Usability audits</li></ul>
       </article>
-      <article class="svc-card">
+      <article class="svc-card glow-card">
+        <div class="card-glow" aria-hidden="true"></div>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11"/></svg></div>
         <h3>UI designing</h3>
         <p>Clean, consistent interfaces with accessible visual systems and reusable components.</p>
         <ul><li>Web and mobile screens</li><li>Component libraries</li><li>Visual identity</li></ul>
       </article>
-      <article class="svc-card">
+      <article class="svc-card glow-card">
+        <div class="card-glow" aria-hidden="true"></div>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>
         <h3>Prototyping</h3>
         <p>Bring ideas to life with clickable, tested flows that stakeholders can try early.</p>
@@ -117,17 +154,17 @@
       <h2>My projects</h2>
     </div>
     <div class="proj">
-      <a class="card" href="#contact">
-        <div class="art a1"><span class="num">Healthcare Mobile App</span><div class="ui"><s></s><s></s><s></s><s></s><div class="chips"><i></i><i></i><i></i></div></div></div>
-        <h3>Healthcare dashboard</h3><p>UX research &middot; UI design</p>
+      <a class="card tilt-card" href="#contact">
+        <div class="art a1"><span class="num">Healthcare Mobile App</span><div class="ui"><s></s><s></s><s></s><s></s><div class="chips"><i></i><i></i><i></i></div></div><span class="card-arrow" aria-hidden="true">&nearr;</span></div>
+        <div class="card-meta"><h3>Healthcare dashboard</h3><p>UX research &middot; UI design</p></div>
       </a>
-      <a class="card" href="#contact">
-        <div class="art a2"><span class="num">Case study</span><div class="ui"><s></s><s></s><s></s><s></s><div class="chips"><i></i><i></i><i></i></div></div></div>
-        <h3>Checkout flow</h3><p>Prototyping &middot; Usability testing</p>
+      <a class="card tilt-card" href="#contact">
+        <div class="art a2"><span class="num">Case study</span><div class="ui"><s></s><s></s><s></s><s></s><div class="chips"><i></i><i></i><i></i></div></div><span class="card-arrow" aria-hidden="true">&nearr;</span></div>
+        <div class="card-meta"><h3>Checkout flow</h3><p>Prototyping &middot; Usability testing</p></div>
       </a>
-      <a class="card" href="#contact">
-        <div class="art a3"><span class="num">Case study</span><div class="ui"><s></s><s></s><s></s><s></s><div class="chips"><i></i><i></i><i></i></div></div></div>
-        <h3>Portfolio site</h3><p>Branding &middot; Web design</p>
+      <a class="card tilt-card" href="#contact">
+        <div class="art a3"><span class="num">Case study</span><div class="ui"><s></s><s></s><s></s><s></s><div class="chips"><i></i><i></i><i></i></div></div><span class="card-arrow" aria-hidden="true">&nearr;</span></div>
+        <div class="card-meta"><h3>Portfolio site</h3><p>Branding &middot; Web design</p></div>
       </a>
     </div>
     <a class="more" href="#contact">View more case studies &rarr;</a>
