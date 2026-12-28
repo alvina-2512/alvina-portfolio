@@ -326,3 +326,8 @@ header.scrolled{box-shadow:0 10px 30px -18px rgba(15,31,29,.45)}
   .arch-img{animation:none}
   .hero .tag,.hero h1 .l1,.hero h1 .l2,.hero .lede,.hero .btns,.hero-metrics,.scroll-cue,.hero .portrait-wrap,.hero-badge.b1,.hero-badge.b2,.floating-card,.orb.o1,.orb.o2{animation:none}
 }
+
+/* WeCure project card */
+.art.a1.wc{background:linear-gradient(150deg,#41814f,#1d582a)}
+.art.wc img{position:absolute;width:38%;top:24%;left:11%;border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.art.wc img+img{left:51%;top:17%}
