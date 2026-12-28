@@ -331,3 +331,9 @@ header.scrolled{box-shadow:0 10px 30px -18px rgba(15,31,29,.45)}
 .art.a1.wc{background:linear-gradient(150deg,#41814f,#1d582a)}
 .art.wc img{position:absolute;width:38%;top:24%;left:11%;border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.3)}
 .art.wc img+img{left:51%;top:17%}
+
+/* PowerFit project card + 2x2 project grid */
+.art.a4.pf{background:linear-gradient(150deg,#26330d,#080908)}
+.art.pf img{position:absolute;width:38%;height:auto;left:9%;top:23%;border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.art.pf img+img{left:53%;top:31%}
+@media(min-width:581px){.proj{grid-template-columns:1fr 1fr}}
