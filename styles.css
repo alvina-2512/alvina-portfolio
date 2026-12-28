@@ -337,3 +337,24 @@ header.scrolled{box-shadow:0 10px 30px -18px rgba(15,31,29,.45)}
 .art.pf img{position:absolute;width:38%;height:auto;left:9%;top:23%;border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.45)}
 .art.pf img+img{left:53%;top:31%}
 @media(min-width:581px){.proj{grid-template-columns:1fr 1fr}}
+
+/* tools showcase */
+.stage{--lx:50%;--ly:30%;position:relative;overflow:hidden;border-radius:32px;padding:48px 20px 32px;text-align:center;color:#eaf2f0;background:radial-gradient(420px circle at var(--lx) var(--ly),rgba(76,201,180,.22),transparent 70%),linear-gradient(160deg,#12302b,#081311);box-shadow:0 40px 80px -50px rgba(8,19,17,.8)}
+.stage h2{margin:0 0 32px;color:inherit;font-size:clamp(1.7rem,4vw,2.6rem)}
+.ring{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.tool{box-sizing:border-box;width:220px;height:260px;padding:28px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border-radius:26px;border:1px solid rgba(255,255,255,.14);background:linear-gradient(165deg,#1d3b35,#0f211e)}
+.tool i{display:grid;place-items:center;width:84px;height:84px;border-radius:24px;font-style:normal;font-weight:800;font-size:1.5rem;color:#111;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 16px 30px -14px #000}
+.tool i{background:#8a9a96}.t-html i{background:#f06a3c}.t-css i{background:#368fe2}.t-js i{background:#f7df1e}.t-figma i{background:#a259ff}.t-github i{background:#eaf2f0}
+.tool h3{margin:6px 0 0;color:#fff;font-size:1.25rem}
+.tool p{margin:0;font-size:.85rem;line-height:1.5;color:#b7cbc6}
+.live .ring{display:block;position:relative;height:290px;touch-action:pan-y;cursor:grab;user-select:none}
+.live .tool{position:absolute;left:50%;top:10px;visibility:hidden}
+.live .tool.front{border-color:#4cc9b4;box-shadow:0 0 0 1px #4cc9b4,0 30px 60px -24px rgba(76,201,180,.55)}
+.picks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:20px}
+.picks button{font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;padding:8px 14px;border-radius:999px;border:1px solid transparent;background:none;color:#b7cbc6}
+.picks button[aria-pressed="true"]{background:#eaf2f0;color:#0c1715}
+
+/* GSAP handles these, so the older CSS versions are switched off */
+.gs-on .hero h1 .l1,.gs-on .hero h1 .l2,.gs-on .hero .lede,.gs-on .hero .btns,.gs-on .hero-metrics,.gs-on .hero .portrait-wrap,.gs-on .arch-img,.gs-on .big span{animation:none}
+.gs-on .hero-badge.b1,.gs-on .hero-badge.b2,.gs-on .floating-card{animation:none}
+.gs-on .art{transform-style:preserve-3d}
