@@ -9,12 +9,6 @@
     root.setAttribute('data-theme',dark?'light':'dark');
   });
 
-  var t=document.getElementById('track');
-  function step(d){var c=t.querySelector('.quote');t.scrollBy({left:d*(c.offsetWidth+20),behavior:'smooth'})}
-  document.getElementById('prev').onclick=function(){step(-1)};
-  document.getElementById('next').onclick=function(){step(1)};
-  t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){step(1)}if(e.key==='ArrowLeft'){step(-1)}});
-
   var cp=document.getElementById('copy'),em=document.getElementById('email');
   cp.addEventListener('click',function(){
     var txt=em.textContent;

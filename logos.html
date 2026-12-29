@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Logo collection | Alvina</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Manrope:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="styles.css"><style>
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin-top:40px;align-items:start}
+.pf-grid figure{margin:0}.pf-grid img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:var(--shadow)}
+figcaption{text-align:center;color:var(--muted);font-size:.9rem;margin-top:12px}
+.pf-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.pf-grid img{aspect-ratio:1;object-fit:contain;border:1px solid var(--line)}
+</style></head><body>
+<header><div class="bar"><a class="logo" href="index.html"><img src="alvina-mark.svg" alt="" width="40" height="40">Alvina</a><a href="index.html#projects" style="margin-left:auto">Back to projects</a><button class="icon-btn" id="theme" aria-label="Switch light or dark theme">&#9680;</button></div></header>
+<main><section><div class="wrap"><div class="head"><h1>Logo collection</h1><p class="lede" style="margin-top:16px">Logo designs for skincare, patisserie, coffee and lion-themed identities.</p></div>
+<div class="pf-grid"><figure><img src="logo-elvera.webp" alt="Elvéra logo with a leaf and drop mark and the line The Ritual of Radiance" width="1024" height="1024" style="background:#ffe5f7"><figcaption>Elvéra</figcaption></figure>
+<figure><img src="logo-le-petit-four.webp" alt="Le Petit Four patisserie logo with an illustrated cake" width="720" height="528" style="background:#fbeee5"><figcaption>Le Petit Four</figcaption></figure>
+<figure><img src="logo-coffee.webp" alt="Coffee logo with a cup and beans and the line The Art of Living" width="720" height="501" style="background:#ffffff"><figcaption>Coffee: The Art of Living</figcaption></figure>
+<figure><img src="logo-the-king.webp" alt="The King logo with a lion head in a circle and wings" width="720" height="532" style="background:#ffffff"><figcaption>The King</figcaption></figure>
+</div></div></section></main>
+<script>var r=document.documentElement;document.getElementById('theme').onclick=function(){var d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark'};</script>
+</body></html>
